@@ -1,0 +1,57 @@
+dataset,feature,importance_mean,importance_std
+dropout_graduate_early,Tuition fees up to date,0.05959324258553846,0.008759738978094964
+dropout_graduate_early,Scholarship holder,0.04988175190918816,0.019957153353186572
+dropout_graduate_early,Application mode grouped,0.0472050497791104,0.005550608550040134
+dropout_graduate_early,Gender,0.03933741301402847,0.015655689946905246
+dropout_graduate_early,Age at enrollment,0.031951345960660425,0.0016008006191976603
+dropout_graduate_early,Admission grade,0.02257553748933059,0.008217739549800478
+dropout_graduate_early,Mother_occupation_group,0.014767595529283462,0.0030900325882358545
+dropout_graduate_early,Debtor,0.014188140330780263,0.004329928680463156
+dropout_graduate_early,Father_qualification_group,0.012453334846759145,0.00521055836308837
+dropout_graduate_early,Father_occupation_group,0.011752287497903491,0.004212967786309029
+dropout_graduate_early,Previous qualification (grade),0.010042919590715437,0.0031551777803324895
+dropout_graduate_early,Unemployment rate,0.009641522927537815,0.002011063717544383
+dropout_graduate_early,GDP,0.007589771151578861,0.0034006181217942897
+dropout_graduate_early,Mother_qualification_group,0.0074677180805784674,0.004791725344826517
+dropout_graduate_early,Application order,0.0055536884845475585,0.001582387617260627
+dropout_graduate_early,Marital_status_group,0.005070134878784449,0.00563720390908421
+dropout_graduate_early,Course,0.004836960030319903,0.00467487812459291
+dropout_graduate_early,Previous_qualification_group,0.004470163858332677,0.005591615937071386
+dropout_graduate_early,International,0.003035041096454738,0.002912139899359375
+dropout_graduate_early,Inflation rate,0.0023880466927332033,0.0016401448477760332
+dropout_graduate_early,Educational special needs,0.001441498859459256,0.0015927947222680872
+dropout_graduate_early,Displaced,0.0002465457248065794,0.0034739224197814257
+dropout_graduate_late,Curricular units 2nd sem (approved),0.20569413367417902,0.011709288558577283
+dropout_graduate_late,Curricular units 1st sem (approved),0.07072807596984151,0.010731760444282085
+dropout_graduate_late,Tuition fees up to date,0.058591449397115226,0.004408269790657109
+dropout_graduate_late,Curricular units 2nd sem (enrolled),0.019319262246081315,0.004837276134144772
+dropout_graduate_late,Course,0.015279978677976125,0.003559851472964004
+dropout_graduate_late,Curricular units 1st sem (enrolled),0.013770762423626182,0.007364233524650018
+dropout_graduate_late,Scholarship holder,0.013061697335842216,0.003791854968383261
+dropout_graduate_late,Curricular units 2nd sem (grade),0.009947803818978574,0.006800014358854487
+dropout_graduate_late,Unemployment rate,0.00967092836609329,0.0029551784705123775
+dropout_graduate_late,Curricular units 2nd sem (evaluations),0.009613882817261433,0.00452977139797223
+dropout_graduate_late,Inflation rate,0.00943925604961211,0.002667350143627484
+dropout_graduate_late,GDP,0.008383383809063338,0.001683391502032399
+dropout_graduate_late,Curricular units 1st sem (without evaluations),0.007701821278152931,0.002899774725173133
+dropout_graduate_late,Debtor,0.00766887976986208,0.001708865198078686
+dropout_graduate_late,Curricular units 2nd sem (without evaluations),0.007112514476666121,0.00292632377856278
+dropout_graduate_late,Curricular units 1st sem (credited),0.004002684004026413,0.006315655620118686
+dropout_graduate_late,Application mode grouped,0.0038134817167993383,0.0012694564697397744
+dropout_graduate_late,Previous qualification (grade),0.0037979279555687027,0.002895795913030531
+dropout_graduate_late,Father_qualification_group,0.003599121904870639,0.0015237427140713143
+dropout_graduate_late,Mother_qualification_group,0.003320924815696813,0.0038341088299364452
+dropout_graduate_late,Age at enrollment,0.0032101668531303363,0.004166557367997702
+dropout_graduate_late,International,0.0031936630721925096,0.0025175479604701
+dropout_graduate_late,Curricular units 1st sem (grade),0.0027362400191067726,0.0028493449818448235
+dropout_graduate_late,Mother_occupation_group,0.0022755211261204166,0.0038331390713464302
+dropout_graduate_late,Previous_qualification_group,0.0020420257023062716,0.0010263274157541222
+dropout_graduate_late,Application order,0.002031169506912489,0.0015506704734755627
+dropout_graduate_late,Educational special needs,0.002027866669775391,0.0013096094176363751
+dropout_graduate_late,Gender,0.0012965270024093201,0.0028626972674815477
+dropout_graduate_late,Curricular units 1st sem (evaluations),0.0012172215761673266,0.0025244504717545067
+dropout_graduate_late,Admission grade,0.0011863253198906465,0.002777387049478635
+dropout_graduate_late,Marital_status_group,0.0003241122071103719,0.000648224414220744
+dropout_graduate_late,Curricular units 2nd sem (credited),7.012773130483651e-05,0.004478391861201769
+dropout_graduate_late,Father_occupation_group,-0.0008906027349316226,0.0022877357950719995
+dropout_graduate_late,Displaced,-0.0015422602639390437,0.003136828239766053

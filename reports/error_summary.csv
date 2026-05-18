@@ -1,0 +1,7 @@
+dataset,error_type,count,percentage
+dropout_graduate_early,correct,562,77.41046831955923
+dropout_graduate_early,false_negative_dropout,78,10.743801652892563
+dropout_graduate_early,false_positive_dropout,86,11.84573002754821
+dropout_graduate_late,correct,664,91.46005509641874
+dropout_graduate_late,false_negative_dropout,42,5.785123966942149
+dropout_graduate_late,false_positive_dropout,20,2.7548209366391188
